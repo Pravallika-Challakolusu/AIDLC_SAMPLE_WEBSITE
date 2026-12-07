@@ -30,12 +30,12 @@ export default function App() {
       <main>
         <section className="hero" id="top">
           <p className="eyebrow">Frontend demonstration</p>
-          <h1 className="hero-heading">A simple page ready for your next change</h1>
+          <h1 className="hero-heading">Welcome to My AIDLC Demo Website</h1>
           <p className="hero-description">
             Lumen is a small website used to try a natural-language edit. The hero is the only part this first task should touch.
           </p>
           <a className="hero-cta" href="#features">
-            Learn more
+            Explore Now
           </a>
         </section>
 
