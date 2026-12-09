@@ -22,7 +22,7 @@ export default function App() {
         </a>
         <nav className="nav" aria-label="Primary">
           <a href="#top">Home</a>
-          <a href="#features">Features</a>
+          <a href="#features">Highlights</a>
           <a href="#about">About</a>
         </nav>
       </header>
